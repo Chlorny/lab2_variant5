@@ -3,16 +3,16 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>sc.studio — Реєстрація</title>
+    <title>sc.studio</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <style>
-        h2 {
-            color: #FF4D00;
-            text-align: center;
-        }
-    </style>
+<style>
+    h2 {
+        color: white;
+        text-align: center;
+    }
+</style>
 </head>
 <body>
 
@@ -20,54 +20,36 @@
         <img src="scstudi.svg" alt="sc.studio">
     </h1>
 
-    <form class="registration" action="#">
+    <h2>Про студію</h2>
 
-        <h2>Реєстрація</h2>
-
-        <label for="name">Ім'я *</label>
-        <input type="text" id="name"
-               placeholder="Введіть ім'я"
-               minlength="2" required>
-
-        <label for="email">Електронна пошта *</label>
-        <input type="email" id="email"
-               placeholder="example@gmail.com" required>
-
-        <label for="password">Пароль *</label>
-        <input type="password" id="password"
-               placeholder="Мінімум 8 символів"
-               minlength="8" required>
-
-        <label for="phone">
-            Телефон
-            <span class="optional-text">необов'язково</span>
-        </label>
-
-        <input type="tel" id="phone"
-               placeholder="0501234567"
-               pattern="[0-9]{10}">
-
-        <button type="submit">Зареєструватися</button>
-
-        <p style="color: gray;">
-            * Обов'язкові поля
+    <div class="info">
+        <p>
+            sc.studio — студія графічного дизайну,
+            яка спеціалізується на створенні візуальних
+            рішень для брендів та творчих проєктів.
         </p>
 
-    </form>
-<div class="contacts">
-    <div class="content">
-        <img src="logoscstudi.svg" class="contact-logo" alt="Логотип студії">
-
-        <p>
-            Instagram
-            <br>
-            <a href="https://www.instagram.com/sc.studi/">
-                @sc.studi
-            </a>
+        <p style="color: #000000;">
+            Послуги: графічний дизайн, айдентика,
+            дизайн поліграфії та соціальних мереж.
         </p>
     </div>
 
-    <div class="tab">Contacts</div>
-</div>
+    <div class="contacts">
+        <div class="content">
+            <img src="logoscstudi.svg" class="contact-logo" alt="Логотип студії">
+
+            <p>
+                Instagram
+                <br>
+                <a href="https://www.instagram.com/sc.studi/">
+                    @sc.studi
+                </a>
+            </p>
+        </div>
+
+        <div class="tab">Contacts</div>
+    </div>
+
 </body>
 </html>

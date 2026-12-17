@@ -1,13 +1,12 @@
-
 body {
     background-color: #FFDF32;
     background-image: url("background.png");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    color: black;
+    color: #000000;
     font-family: Inter, regular;
-    margin: 30px;
+    margin: 50px;
     min-height: 150vh;
 }
 
@@ -16,85 +15,30 @@ body {
 }
 
 #zagolovok img {
-    width: 200px;
+    width: 300px;
     height: auto;
 }
 
-.registration {
-    position: fixed;
-    top: 55%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background-color: white;
-    width: 340px;
-    max-width: 90%;
-    max-height: 75vh;
-    overflow: auto;
-    padding: 25px;
-    box-sizing: border-box;
-    border-radius: 40px;
+.info {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    overflow: hidden;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    line-height: 1.6;
 }
 
-label {
-    display: block;
-    margin-top: 15px;
-    margin-bottom: 5px;
-    font-size: 14px;
+.logo {
+    float: left;
+    width: 120px;
+    height: auto;
+    margin-right: 20px;
 }
 
-input {
-    width: 100%;
-    padding: 10px;
-    box-sizing: border-box;
-    border: 2px solid gray;
-    border-radius: 50px;
-    font-family: Inter, regular;
-}
-
-input:required {
-    background-color: #FFF5F0;
-}
-
-input:optional {
-    background-color: #F2F2F2;
-}
-
-input:valid {
-    border-color: green;
-}
-
-input:invalid {
-    border-color: red;
-}
-
-.optional-text {
-    float: right;
-    color: gray;
-    font-size: 12px;
-}
-
-button {
-    width: 100%;
-    margin-top: 20px;
-    padding: 12px;
-    background-color: #FF4D00;
-    color: white;
-    border: none;
-    border-radius: 1px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #DD4200;
-}
-
-.registration p {
-    font-size: 12px;
-}
 .contacts {
     position: fixed;
-    top: 50%;
-    transform: translateY(-50%);
+    top: 200px;
     left: -250px;
     width: 280px;
     height: 120px;
